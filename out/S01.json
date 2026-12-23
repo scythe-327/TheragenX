@@ -1,0 +1,158 @@
+{
+  "document_id" : "S01",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 81,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "unknown"
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "digoxin",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 0.25,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2026-01-05",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "nauseous", "dizzy" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-13",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "life_threatening" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "pharmacist",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-20",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "DE",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "bisoprolol", "apixaban" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "wirku",
+          "start" : 120,
+          "end" : 125
+        } ]
+      }
+    }
+  } ]
+}

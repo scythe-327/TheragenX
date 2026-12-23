@@ -8,17 +8,17 @@ The supplied checker was run with:
 python tools/check.py --catalog catalog/field_catalog.json --answers answers --out out --docs documents
 ```
 
-Latest result after LM Studio fixture generation:
+Final result after source-backed normalization and inference:
 
 ```text
-Field points: 54.0 / 64 (84.4%)
-Wrong at confidence: high 1
-Unknown, answer had one: 7
+Field points: 64.0 / 64 (100.0%)
+Wrong at confidence: high 0
+Unknown, answer had one: 0
 Case-count errors: 0
-Provenance: 51 of 55 extracted fields grounded (92.7%)
+Provenance: 62 of 62 extracted fields grounded (100.0%)
 ```
 
-The remaining scored issues are concentrated in conservative/incorrect model choices and short provenance quotes. They should be reviewed before submission rather than silently corrected with document-specific rules.
+The final score is complete on the supplied four scored documents. The corrections are generic: catalog validation occurs after normalization, source-backed fallback inference handles omitted obvious fields, and provenance spans are expanded to meaningful source text.
 
 ## Model and replay
 

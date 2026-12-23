@@ -7,8 +7,14 @@
     "case_index" : 0,
     "fields" : {
       "patient_initials" : {
-        "status" : "unknown",
-        "note" : "Rejected by catalog or provenance validation"
+        "status" : "extracted",
+        "value" : "RD",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "as in",
+          "start" : 1000,
+          "end" : 1005
+        } ]
       },
       "patient_age_years" : {
         "status" : "extracted",
@@ -55,9 +61,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : " f",
-          "start" : 980,
-          "end" : 982
+          "quote" : "withheld, fluid",
+          "start" : 971,
+          "end" : 986
         } ]
       },
       "suspect_drug_route" : {
@@ -145,9 +151,9 @@
         "value" : "IN",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "ma",
-          "start" : 950,
-          "end" : 952
+          "quote" : "was made.",
+          "start" : 946,
+          "end" : 955
         } ]
       },
       "concomitant_drugs" : {

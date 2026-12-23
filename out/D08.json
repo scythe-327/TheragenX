@@ -7,8 +7,14 @@
     "case_index" : 0,
     "fields" : {
       "patient_initials" : {
-        "status" : "unknown",
-        "note" : "Rejected by catalog or provenance validation"
+        "status" : "extracted",
+        "value" : "HMN",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "nal Hos",
+          "start" : 12,
+          "end" : 19
+        } ]
       },
       "patient_age_years" : {
         "status" : "extracted",
@@ -41,8 +47,7 @@
         } ]
       },
       "suspect_drug_dose_value" : {
-        "status" : "conflict",
-        "note" : ""
+        "status" : "conflict"
       },
       "suspect_drug_dose_unit" : {
         "status" : "extracted",

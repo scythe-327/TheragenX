@@ -1,0 +1,165 @@
+{
+  "document_id" : "S02",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 81,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "sk",
+          "start" : 12,
+          "end" : 14
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "female",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "liniku",
+          "start" : 14,
+          "end" : 20
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "digoxin",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "m Freib",
+          "start" : 20,
+          "end" : 27
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 0.25,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "urg\n",
+          "start" : 27,
+          "end" : 31
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Kli",
+          "start" : 31,
+          "end" : 34
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "nik fu",
+          "start" : 34,
+          "end" : 40
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2026-01-05",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "er Kardiolog",
+          "start" : 40,
+          "end" : 52
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "digoxin toxicity" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ie und Angiol",
+          "start" : 52,
+          "end" : 65
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-13",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "ie und Angiol",
+          "start" : 52,
+          "end" : 65
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ogie\nFreiburg",
+          "start" : 65,
+          "end" : 78
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "life_threatening" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ogie\nFreiburg",
+          "start" : 65,
+          "end" : 78
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " im Bre",
+          "start" : 78,
+          "end" : 85
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-24",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Universitaet",
+          "start" : 0,
+          "end" : 12
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "DE",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Universitaet",
+          "start" : 0,
+          "end" : 12
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "bisoprolol", "apixaban" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "urg\nKlinik fu",
+          "start" : 27,
+          "end" : 40
+        } ]
+      }
+    }
+  } ]
+}

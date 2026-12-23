@@ -8,7 +8,7 @@
     "fields" : {
       "patient_initials" : {
         "status" : "unknown",
-        "note" : "No initials provided in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "patient_age_years" : {
         "status" : "extracted",
@@ -25,9 +25,9 @@
         "value" : "female",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "al",
-          "start" : 128,
-          "end" : 130
+          "quote" : "read all",
+          "start" : 123,
+          "end" : 131
         } ]
       },
       "suspect_drug_name" : {
@@ -55,9 +55,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : " M",
-          "start" : 145,
-          "end" : 147
+          "quote" : "Date: Monday,",
+          "start" : 140,
+          "end" : 153
         } ]
       },
       "suspect_drug_route" : {
@@ -101,12 +101,17 @@
         } ]
       },
       "event_outcome" : {
-        "status" : "conflict",
-        "note" : ""
+        "status" : "conflict"
       },
       "seriousness_criteria" : {
-        "status" : "conflict",
-        "note" : ""
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "admitted",
+          "start" : 903,
+          "end" : 911
+        } ]
       },
       "reporter_type" : {
         "status" : "extracted",

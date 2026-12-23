@@ -8,15 +8,15 @@
     "fields" : {
       "patient_initials" : {
         "status" : "unknown",
-        "note" : "No patient initials mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "patient_age_years" : {
         "status" : "unknown",
-        "note" : "No patient age mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "patient_sex" : {
         "status" : "unknown",
-        "note" : "No patient sex mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "suspect_drug_name" : {
         "status" : "extracted",
@@ -50,27 +50,27 @@
       },
       "suspect_drug_route" : {
         "status" : "unknown",
-        "note" : "No route of administration mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "suspect_drug_start_date" : {
         "status" : "unknown",
-        "note" : "No drug start date mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "event_terms" : {
         "status" : "unknown",
-        "note" : "No specific reactions mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "event_onset_date" : {
         "status" : "unknown",
-        "note" : "No reaction onset date mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "event_outcome" : {
         "status" : "unknown",
-        "note" : "No outcome of the reaction mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "seriousness_criteria" : {
         "status" : "unknown",
-        "note" : "No seriousness criteria mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       },
       "reporter_type" : {
         "status" : "extracted",
@@ -97,14 +97,14 @@
         "value" : "CA",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "c:",
-          "start" : 100,
-          "end" : 102
+          "quote" : "Cc: medinfo@aldermoor-pharma.example",
+          "start" : 99,
+          "end" : 135
         } ]
       },
       "concomitant_drugs" : {
         "status" : "unknown",
-        "note" : "No concomitant drugs mentioned in the document."
+        "note" : "Rejected by catalog or provenance validation"
       }
     }
   } ]

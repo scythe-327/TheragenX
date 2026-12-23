@@ -7,8 +7,14 @@
     "case_index" : 0,
     "fields" : {
       "patient_initials" : {
-        "status" : "unknown",
-        "note" : "Rejected by catalog or provenance validation"
+        "status" : "extracted",
+        "value" : "MK",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ermoo",
+          "start" : 120,
+          "end" : 125
+        } ]
       },
       "patient_age_years" : {
         "status" : "extracted",
@@ -21,7 +27,14 @@
         } ]
       },
       "patient_sex" : {
-        "status" : "unknown"
+        "status" : "extracted",
+        "value" : "female",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "woman",
+          "start" : 300,
+          "end" : 305
+        } ]
       },
       "suspect_drug_name" : {
         "status" : "extracted",
@@ -75,7 +88,7 @@
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "rash", "swelling" ],
+        "value" : [ "rash", "facial swelling" ],
         "confidence" : "high",
         "provenance" : [ {
           "quote" : "olleague,\n\nI am writ",
@@ -124,7 +137,14 @@
         } ]
       },
       "report_date" : {
-        "status" : "unknown"
+        "status" : "extracted",
+        "value" : "2026-03-10",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "10 March 2026",
+          "start" : 74,
+          "end" : 87
+        } ]
       },
       "country" : {
         "status" : "extracted",

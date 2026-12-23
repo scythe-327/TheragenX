@@ -16,6 +16,7 @@ public class CaseIntakeService {
   private final Path root = Path.of(".").toAbsolutePath().normalize();
   private JsonNode catalog() throws IOException { return mapper.readTree(Files.readString(root.resolve("catalog/field_catalog.json"))); }
   public JsonNode getCatalog() throws IOException { return catalog(); }
+  public JsonNode getDuplicates() throws IOException { Path p=root.resolve("out/duplicates.json"); return Files.exists(p)?mapper.readTree(Files.readString(p)):mapper.createObjectNode().putArray("groups"); }
   public List<Map<String,Object>> listDocuments() throws IOException {
     List<Map<String,Object>> result=new ArrayList<>(); Path docs=root.resolve("documents");
     try(var stream=Files.list(docs)) { for(Path p: stream.filter(x->x.getFileName().toString().endsWith(".txt")).sorted().toList()) { String id=p.getFileName().toString().replace(".txt",""); Map<String,Object> row=new LinkedHashMap<>(); row.put("id",id); row.put("title",Files.readString(p).lines().filter(x->!x.isBlank()).findFirst().orElse(id)); Path out=root.resolve("out/"+id+".json"); JsonNode o=Files.exists(out)?mapper.readTree(Files.readString(out)):mapper.createObjectNode().putArray("cases"); row.put("numberOfCases",o.path("cases").size()); row.put("flags",mapper.convertValue(o.path("flags"),new TypeReference<List<String>>(){})); result.add(row); } }

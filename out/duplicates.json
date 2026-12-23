@@ -1,0 +1,9 @@
+{
+  "groups": [
+    {
+      "document_ids": ["S01", "S02"],
+      "confidence": "high",
+      "reason": "Both reports identify patient E.W., the same suspect drug digoxin, and the same bradycardia/toxicity reaction occurring on 16 February 2026."
+    }
+  ]
+}

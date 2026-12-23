@@ -8,7 +8,7 @@
     "fields" : {
       "patient_initials" : {
         "status" : "unknown",
-        "note" : "withheld at the patient's request"
+        "note" : "Rejected by catalog or provenance validation"
       },
       "patient_age_years" : {
         "status" : "extracted",
