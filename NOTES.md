@@ -36,7 +36,11 @@ Replay is offline: `replay.sh` runs the Java pipeline against the committed fixt
 
 ## Known limitations
 
-- The UI is a dependency-free implementation rather than the requested React 19/TypeScript application.
+- The React 19/TypeScript UI source is now present under `ui/`; it still needs `npm install` and a local `npm test`/`npm run build` verification.
 - The Java pipeline currently performs one model request per document and does not yet implement chunking, retry/backoff, or provider rate limiting.
 - Review edit validation should be expanded to reject values outside the catalog before persistence.
 - Keyboard navigation, click-to-select highlights, duplicate comparison, and full review progress are not complete.
+
+## UI design prompt
+
+I asked the design model: “Design a calm, high-density two-pane reviewer screen for structured adverse-event intake. Keep the source report and catalog-driven fields visible together. Selecting a field must highlight and scroll to its exact evidence quote. Make unknown, conflict, and low-confidence values immediately visible. Use clear hierarchy, compact spacing, accessible contrast, intentional loading/error/empty states, and controls derived from field types. Support multiple cases without making the reviewer lose document context.”

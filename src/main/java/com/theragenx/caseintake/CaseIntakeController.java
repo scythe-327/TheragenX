@@ -9,6 +9,7 @@ import java.util.*;
 
 @RestController
 @RequestMapping("/api")
+@CrossOrigin(origins = {"http://localhost:5173"})
 public class CaseIntakeController {
   private final CaseIntakeService service;
   public CaseIntakeController(CaseIntakeService service){this.service=service;}
