@@ -1,0 +1,9 @@
+{
+  "name": "case-intake-review-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc --noEmit && vite build", "test": "tsc --noEmit" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": {}
+}
