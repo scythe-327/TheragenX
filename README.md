@@ -12,7 +12,7 @@ mvn spring-boot:run
 
 The Spring API serves `GET /api/catalog`, `GET /api/documents`, and `GET /api/documents/{id}` on port 8080. The UI is available at http://localhost:8080/.
 
-For Java pipeline replay, add `-Dcase-intake.pipeline=true` to the IntelliJ Spring Boot VM options. It reads `fixtures/` without network. To call LM Studio, set `LM_STUDIO_URL` and start its local server before launching.
+For Java pipeline replay, add `-Dcase-intake.pipeline=true` to the IntelliJ Spring Boot VM options. It reads `fixtures/` without network. To call LM Studio, set `LM_STUDIO_URL=http://127.0.0.1:1234/v1/chat/completions` and `LM_STUDIO_MODEL=mistralai/ministral-3-14b-reasoning` in the IntelliJ run configuration environment, then start its local server before launching.
 
 Review edits use `PATCH /api/documents/{id}/cases/{caseIndex}/fields/{fieldId}` with JSON such as `{"status":"extracted","value":"female","note":"Accepted by reviewer"}`.
 
