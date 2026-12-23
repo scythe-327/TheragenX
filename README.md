@@ -41,6 +41,8 @@ The model responses are recorded in `fixtures/`; subsequent builds replay them w
 ./replay.sh
 ```
 
+`replay.sh` uses the Java/Spring pipeline and the committed `fixtures/` without contacting LM Studio. It regenerates `out/` from the recordings and catalog.
+
 The optional first argument is an alternate catalog path. The pipeline validates every recorded value against the supplied catalog and emits `unknown` when a field is missing or invalid.
 
 ## Design

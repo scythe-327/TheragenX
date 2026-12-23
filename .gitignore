@@ -4,3 +4,5 @@ __pycache__/
 .idea/
 *.iml
 target/
+*.log
+*.err

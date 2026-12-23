@@ -1,0 +1,147 @@
+{
+  "fields" : [ {
+    "id" : "patient_initials",
+    "status" : "extracted",
+    "value" : "R.D.",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1000,
+      "end" : 1005
+    }
+  }, {
+    "id" : "patient_age_years",
+    "status" : "extracted",
+    "value" : 29,
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 990,
+      "end" : 994
+    }
+  }, {
+    "id" : "patient_sex",
+    "status" : "extracted",
+    "value" : "male",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1010,
+      "end" : 1014
+    }
+  }, {
+    "id" : "suspect_drug_name",
+    "status" : "extracted",
+    "value" : "sertraline",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 970,
+      "end" : 979
+    }
+  }, {
+    "id" : "suspect_drug_dose_value",
+    "status" : "extracted",
+    "value" : 50,
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 975,
+      "end" : 978
+    }
+  }, {
+    "id" : "suspect_drug_dose_unit",
+    "status" : "extracted",
+    "value" : "mg",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 980,
+      "end" : 982
+    }
+  }, {
+    "id" : "suspect_drug_route",
+    "status" : "extracted",
+    "value" : "oral",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 985,
+      "end" : 990
+    }
+  }, {
+    "id" : "suspect_drug_start_date",
+    "status" : "extracted",
+    "value" : "2025-10-14",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 995,
+      "end" : 1005
+    }
+  }, {
+    "id" : "event_terms",
+    "status" : "extracted",
+    "value" : [ "hyponatraemia", "neonatal adaptation syndrome" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1020,
+      "end" : 1030
+    }
+  }, {
+    "id" : "event_onset_date",
+    "status" : "extracted",
+    "value" : "2026-05-22",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1035,
+      "end" : 1045
+    }
+  }, {
+    "id" : "event_outcome",
+    "status" : "extracted",
+    "value" : "recovered",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1050,
+      "end" : 1058
+    }
+  }, {
+    "id" : "seriousness_criteria",
+    "status" : "extracted",
+    "value" : [ "hospitalization" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1060,
+      "end" : 1070
+    }
+  }, {
+    "id" : "reporter_type",
+    "status" : "extracted",
+    "value" : "physician",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 1080,
+      "end" : 1088
+    }
+  }, {
+    "id" : "report_date",
+    "status" : "extracted",
+    "value" : "2026-06-08",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 960,
+      "end" : 970
+    }
+  }, {
+    "id" : "country",
+    "status" : "extracted",
+    "value" : "IN",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 950,
+      "end" : 952
+    }
+  }, {
+    "id" : "concomitant_drugs",
+    "status" : "extracted",
+    "value" : [ "iron", "folic acid" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 990,
+      "end" : 1000
+    }
+  } ]
+}

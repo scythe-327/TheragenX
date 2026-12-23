@@ -1,0 +1,97 @@
+{
+  "fields" : [ {
+    "id" : "patient_initials",
+    "status" : "unknown",
+    "note" : "withheld at the patient's request"
+  }, {
+    "id" : "patient_age_years",
+    "status" : "extracted",
+    "value" : 45,
+    "confidence" : "high",
+    "provenance" : "Age: 45"
+  }, {
+    "id" : "patient_sex",
+    "status" : "extracted",
+    "value" : "male",
+    "confidence" : "high",
+    "provenance" : "Sex: Male"
+  }, {
+    "id" : "suspect_drug_name",
+    "status" : "extracted",
+    "value" : "ibuprofen",
+    "confidence" : "high",
+    "provenance" : "Ibuprofen 400 mg tablets"
+  }, {
+    "id" : "suspect_drug_dose_value",
+    "status" : "extracted",
+    "value" : 400,
+    "confidence" : "high",
+    "provenance" : "Ibuprofen 400 mg tablets"
+  }, {
+    "id" : "suspect_drug_dose_unit",
+    "status" : "extracted",
+    "value" : "mg",
+    "confidence" : "high",
+    "provenance" : "Ibuprofen 400 mg tablets"
+  }, {
+    "id" : "suspect_drug_route",
+    "status" : "extracted",
+    "value" : "oral",
+    "confidence" : "high",
+    "provenance" : "one tablet by mouth"
+  }, {
+    "id" : "suspect_drug_start_date",
+    "status" : "extracted",
+    "value" : "2026-04-03",
+    "confidence" : "high",
+    "provenance" : "Treatment started: 03/04/2026"
+  }, {
+    "id" : "event_terms",
+    "status" : "extracted",
+    "value" : [ "gastrointestinal bleed", "faint" ],
+    "confidence" : "high",
+    "provenance" : "passed black tarry stools and felt faint"
+  }, {
+    "id" : "event_onset_date",
+    "status" : "extracted",
+    "value" : "2026-04-28",
+    "confidence" : "high",
+    "provenance" : "On 28/04/2026"
+  }, {
+    "id" : "event_outcome",
+    "status" : "extracted",
+    "value" : "recovered",
+    "confidence" : "high",
+    "provenance" : "Recovered. Seen in the practice on 13/05/2026, well, haemoglobin 118 g/L."
+  }, {
+    "id" : "seriousness_criteria",
+    "status" : "extracted",
+    "value" : [ "hospitalization" ],
+    "confidence" : "high",
+    "provenance" : "admitted for three nights"
+  }, {
+    "id" : "reporter_type",
+    "status" : "extracted",
+    "value" : "nurse",
+    "confidence" : "high",
+    "provenance" : "Sarah Ellison, Advanced Nurse Practitioner (independent prescriber)"
+  }, {
+    "id" : "report_date",
+    "status" : "extracted",
+    "value" : "2026-05-15",
+    "confidence" : "high",
+    "provenance" : "Report completed: 15/05/2026"
+  }, {
+    "id" : "country",
+    "status" : "extracted",
+    "value" : "GB",
+    "confidence" : "high",
+    "provenance" : "Stockport, Greater Manchester, United Kingdom"
+  }, {
+    "id" : "concomitant_drugs",
+    "status" : "extracted",
+    "value" : [ ],
+    "confidence" : "high",
+    "provenance" : "None. The patient does not take any regular medication and denies over-the-counter aspirin use."
+  } ]
+}

@@ -1,0 +1,158 @@
+{
+  "fields" : [ {
+    "id" : "patient_initials",
+    "status" : "extracted",
+    "value" : "H.M.N.",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "patient_age_years",
+    "status" : "extracted",
+    "value" : 72,
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "patient_sex",
+    "status" : "extracted",
+    "value" : "female",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "suspect_drug_name",
+    "status" : "extracted",
+    "value" : "methotrexate",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "suspect_drug_dose_value",
+    "status" : "conflict",
+    "note" : [ {
+      "value" : 15,
+      "provenance" : {
+        "start" : 12,
+        "end" : 19
+      }
+    }, {
+      "value" : 20,
+      "provenance" : {
+        "start" : 12,
+        "end" : 19
+      }
+    } ],
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "suspect_drug_dose_unit",
+    "status" : "extracted",
+    "value" : "mg",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "suspect_drug_route",
+    "status" : "extracted",
+    "value" : "oral",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "suspect_drug_start_date",
+    "status" : "extracted",
+    "value" : "2025-10-07",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "event_terms",
+    "status" : "extracted",
+    "value" : [ "pancytopenia", "severe oral mucositis", "neutropenic sepsis", "pneumonia", "septic shock" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "event_onset_date",
+    "status" : "extracted",
+    "value" : "2026-03-19",
+    "confidence" : "medium",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "event_outcome",
+    "status" : "extracted",
+    "value" : "fatal",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "seriousness_criteria",
+    "status" : "extracted",
+    "value" : [ "death", "life_threatening", "hospitalization" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "reporter_type",
+    "status" : "extracted",
+    "value" : "physician",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "report_date",
+    "status" : "extracted",
+    "value" : "2026-04-14",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "country",
+    "status" : "extracted",
+    "value" : "NZ",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  }, {
+    "id" : "concomitant_drugs",
+    "status" : "extracted",
+    "value" : [ "folic acid", "omeprazole", "cilazapril", "paracetamol", "zoledronic acid" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 12,
+      "end" : 19
+    }
+  } ]
+}

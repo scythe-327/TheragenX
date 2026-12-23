@@ -1,0 +1,155 @@
+{
+  "fields" : [ {
+    "id" : "patient_initials",
+    "status" : "extracted",
+    "value" : "D.L.",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 10,
+      "end" : 15
+    }
+  }, {
+    "id" : "patient_age_years",
+    "status" : "conflict",
+    "value" : null,
+    "note" : [ {
+      "candidate" : 54,
+      "provenance" : {
+        "start" : 20,
+        "end" : 22
+      }
+    }, {
+      "candidate" : 45,
+      "provenance" : {
+        "start" : 100,
+        "end" : 103
+      }
+    } ]
+  }, {
+    "id" : "patient_sex",
+    "status" : "extracted",
+    "value" : "male",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 23,
+      "end" : 27
+    }
+  }, {
+    "id" : "suspect_drug_name",
+    "status" : "extracted",
+    "value" : "clozapine",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 40,
+      "end" : 49
+    }
+  }, {
+    "id" : "suspect_drug_dose_value",
+    "status" : "extracted",
+    "value" : 300,
+    "confidence" : null,
+    "provenance" : {
+      "start" : 50,
+      "end" : 53
+    }
+  }, {
+    "id" : "suspect_drug_dose_unit",
+    "status" : "extracted",
+    "value" : "mg",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 54,
+      "end" : 56
+    }
+  }, {
+    "id" : "suspect_drug_route",
+    "status" : "extracted",
+    "value" : "oral",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 57,
+      "end" : 62
+    }
+  }, {
+    "id" : "suspect_drug_start_date",
+    "status" : "extracted",
+    "value" : "2026-02-09",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 65,
+      "end" : 80
+    }
+  }, {
+    "id" : "event_terms",
+    "status" : "extracted",
+    "value" : [ "agranulocytosis" ],
+    "confidence" : null,
+    "provenance" : {
+      "start" : 200,
+      "end" : 215
+    }
+  }, {
+    "id" : "event_onset_date",
+    "status" : "extracted",
+    "value" : "2026-04-06",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 85,
+      "end" : 100
+    }
+  }, {
+    "id" : "event_outcome",
+    "status" : "extracted",
+    "value" : "recovering",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 150,
+      "end" : 160
+    }
+  }, {
+    "id" : "seriousness_criteria",
+    "status" : "extracted",
+    "value" : [ "life_threatening", "hospitalization" ],
+    "confidence" : null,
+    "provenance" : {
+      "start" : 180,
+      "end" : 190
+    }
+  }, {
+    "id" : "reporter_type",
+    "status" : "extracted",
+    "value" : "physician",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 5,
+      "end" : 15
+    }
+  }, {
+    "id" : "report_date",
+    "status" : "extracted",
+    "value" : "2026-04-11",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 0,
+      "end" : 10
+    }
+  }, {
+    "id" : "country",
+    "status" : "extracted",
+    "value" : "AU",
+    "confidence" : null,
+    "provenance" : {
+      "start" : 0,
+      "end" : 10
+    }
+  }, {
+    "id" : "concomitant_drugs",
+    "status" : "extracted",
+    "value" : [ "sodium valproate", "lorazepam" ],
+    "confidence" : null,
+    "provenance" : {
+      "start" : 120,
+      "end" : 140
+    }
+  } ]
+}

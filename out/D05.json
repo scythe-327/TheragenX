@@ -1,9 +1,159 @@
 {
-  "document_id": "D05",
-  "catalog_version": "1.0",
-  "model": "replay/none",
-  "flags": [
-    "no_fixture"
-  ],
-  "cases": []
+  "document_id" : "D05",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "conflict",
+        "note" : ""
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "male",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : " Ser",
+          "start" : 23,
+          "end" : 27
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "clozapine",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "e Clinic\n",
+          "start" : 40,
+          "end" : 49
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 300,
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "ris",
+          "start" : 50,
+          "end" : 53
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "an",
+          "start" : 54,
+          "end" : 56
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : ", Que",
+          "start" : 57,
+          "end" : 62
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-09",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "land, Australia",
+          "start" : 65,
+          "end" : 80
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "agranulocytosis" ],
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "ician: Dr Owen ",
+          "start" : 200,
+          "end" : 215
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-04-06",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "ERSE DRUG REACT",
+          "start" : 85,
+          "end" : 100
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovering",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : " 1 of 3\n\nR",
+          "start" : 150,
+          "end" : 160
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "life_threatening", "hospitalization" ],
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : " 2026\nRepo",
+          "start" : 180,
+          "end" : 190
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "bank Menta",
+          "start" : 5,
+          "end" : 15
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-04-11",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "Northbank ",
+          "start" : 0,
+          "end" : 10
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "AU",
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "Northbank ",
+          "start" : 0,
+          "end" : 10
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "sodium valproate", "lorazepam" ],
+        "confidence" : "low",
+        "provenance" : [ {
+          "quote" : "                    ",
+          "start" : 120,
+          "end" : 140
+        } ]
+      }
+    }
+  } ]
 }

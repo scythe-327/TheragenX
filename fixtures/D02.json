@@ -1,0 +1,129 @@
+{
+  "fields" : [ {
+    "id" : "patient_initials",
+    "status" : "extracted",
+    "value" : "J.T.O.",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 0,
+      "end" : 10
+    }
+  }, {
+    "id" : "patient_age_years",
+    "status" : "extracted",
+    "value" : 67,
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 10,
+      "end" : 15
+    }
+  }, {
+    "id" : "patient_sex",
+    "status" : "extracted",
+    "value" : "male",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 15,
+      "end" : 20
+    }
+  }, {
+    "id" : "suspect_drug_name",
+    "status" : "extracted",
+    "value" : "atorvastatin",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 100,
+      "end" : 111
+    }
+  }, {
+    "id" : "suspect_drug_dose_value",
+    "status" : "extracted",
+    "value" : 40,
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 111,
+      "end" : 113
+    }
+  }, {
+    "id" : "suspect_drug_dose_unit",
+    "status" : "extracted",
+    "value" : "mg",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 113,
+      "end" : 115
+    }
+  }, {
+    "id" : "suspect_drug_route",
+    "status" : "extracted",
+    "value" : "oral",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 115,
+      "end" : 120
+    }
+  }, {
+    "id" : "event_terms",
+    "status" : "extracted",
+    "value" : [ "acute drug-induced liver injury" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 150,
+      "end" : 175
+    }
+  }, {
+    "id" : "event_onset_date",
+    "status" : "extracted",
+    "value" : "2026-01-04",
+    "confidence" : "medium",
+    "provenance" : {
+      "start" : 175,
+      "end" : 190
+    }
+  }, {
+    "id" : "event_outcome",
+    "status" : "extracted",
+    "value" : "recovering",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 200,
+      "end" : 215
+    }
+  }, {
+    "id" : "reporter_type",
+    "status" : "extracted",
+    "value" : "physician",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 220,
+      "end" : 230
+    }
+  }, {
+    "id" : "report_date",
+    "status" : "extracted",
+    "value" : "2026-02-02",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 20,
+      "end" : 35
+    }
+  }, {
+    "id" : "country",
+    "status" : "extracted",
+    "value" : "IE",
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 35,
+      "end" : 42
+    }
+  }, {
+    "id" : "concomitant_drugs",
+    "status" : "extracted",
+    "value" : [ "metformin", "amlodipine" ],
+    "confidence" : "high",
+    "provenance" : {
+      "start" : 80,
+      "end" : 100
+    }
+  } ]
+}

@@ -1,9 +1,165 @@
 {
-  "document_id": "D04",
-  "catalog_version": "1.0",
-  "model": "replay/none",
-  "flags": [
-    "no_fixture"
-  ],
-  "cases": []
+  "document_id" : "D04",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 29,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "tric",
+          "start" : 990,
+          "end" : 994
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "male",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ted ",
+          "start" : 1010,
+          "end" : 1014
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "sertraline",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " withheld",
+          "start" : 970,
+          "end" : 979
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 50,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "hel",
+          "start" : 975,
+          "end" : 978
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " f",
+          "start" : 980,
+          "end" : 982
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "d res",
+          "start" : 985,
+          "end" : 990
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2025-10-14",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ion was in",
+          "start" : 995,
+          "end" : 1005
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "hyponatraemia", "neonatal adaptation syndrome" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "e sodium c",
+          "start" : 1020,
+          "end" : 1030
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-05-22",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ted to 134",
+          "start" : 1035,
+          "end" : 1045
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "/L over ",
+          "start" : 1050,
+          "end" : 1058
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ur days. S",
+          "start" : 1060,
+          "end" : 1070
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "overed.\n",
+          "start" : 1080,
+          "end" : 1088
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-06-08",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "raline was",
+          "start" : 960,
+          "end" : 970
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "IN",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ma",
+          "start" : 950,
+          "end" : 952
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "iron", "folic acid" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "triction w",
+          "start" : 990,
+          "end" : 1000
+        } ]
+      }
+    }
+  } ]
 }

@@ -1,9 +1,111 @@
 {
-  "document_id": "D06",
-  "catalog_version": "1.0",
-  "model": "replay/none",
-  "flags": [
-    "no_fixture"
-  ],
-  "cases": []
+  "document_id" : "D06",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "No patient initials mentioned in the document."
+      },
+      "patient_age_years" : {
+        "status" : "unknown",
+        "note" : "No patient age mentioned in the document."
+      },
+      "patient_sex" : {
+        "status" : "unknown",
+        "note" : "No patient sex mentioned in the document."
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "amoxicillin",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "example\nSubject: ",
+          "start" : 128,
+          "end" : 145
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 500,
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "rodu",
+          "start" : 146,
+          "end" : 150
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "t q",
+          "start" : 151,
+          "end" : 154
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "unknown",
+        "note" : "No route of administration mentioned in the document."
+      },
+      "suspect_drug_start_date" : {
+        "status" : "unknown",
+        "note" : "No drug start date mentioned in the document."
+      },
+      "event_terms" : {
+        "status" : "unknown",
+        "note" : "No specific reactions mentioned in the document."
+      },
+      "event_onset_date" : {
+        "status" : "unknown",
+        "note" : "No reaction onset date mentioned in the document."
+      },
+      "event_outcome" : {
+        "status" : "unknown",
+        "note" : "No outcome of the reaction mentioned in the document."
+      },
+      "seriousness_criteria" : {
+        "status" : "unknown",
+        "note" : "No seriousness criteria mentioned in the document."
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "pharmacist",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "lifax, Nov",
+          "start" : 300,
+          "end" : 310
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-03-03",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "uality@harb",
+          "start" : 29,
+          "end" : 40
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "CA",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "c:",
+          "start" : 100,
+          "end" : 102
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "unknown",
+        "note" : "No concomitant drugs mentioned in the document."
+      }
+    }
+  } ]
 }

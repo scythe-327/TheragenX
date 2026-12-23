@@ -1,9 +1,151 @@
 {
-  "document_id": "D02",
-  "catalog_version": "1.0",
-  "model": "replay/none",
-  "flags": [
-    "no_fixture"
-  ],
-  "cases": []
+  "document_id" : "D02",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 67,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "BROOK",
+          "start" : 10,
+          "end" : 15
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "male",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " HOSP",
+          "start" : 15,
+          "end" : 20
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "atorvastatin",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Male\nAdmiss",
+          "start" : 100,
+          "end" : 111
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 40,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "io",
+          "start" : 111,
+          "end" : 113
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "n ",
+          "start" : 113,
+          "end" : 115
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "date:",
+          "start" : 115,
+          "end" : 120
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "unknown"
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "acute drug-induced liver injury" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " date: 29 January 2026\nCo",
+          "start" : 150,
+          "end" : 175
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-01-04",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "nsultant: Dr A.",
+          "start" : 175,
+          "end" : 190
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovering",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "epatology\nRepor",
+          "start" : 200,
+          "end" : 215
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "unknown"
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "pared: 2 F",
+          "start" : 220,
+          "end" : 230
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-02-02",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ITAL\nDISCHARGE ",
+          "start" : 20,
+          "end" : 35
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "IE",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "SUMMARY",
+          "start" : 35,
+          "end" : 42
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "metformin", "amlodipine" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "years          Sex: ",
+          "start" : 80,
+          "end" : 100
+        } ]
+      }
+    }
+  } ]
 }

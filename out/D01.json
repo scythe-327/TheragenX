@@ -1,9 +1,151 @@
 {
-  "document_id": "D01",
-  "catalog_version": "1.0",
-  "model": "replay/none",
-  "flags": [
-    "no_fixture"
-  ],
-  "cases": []
+  "document_id" : "D01",
+  "catalog_version" : "1.0",
+  "model" : "lmstudio/local",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "Rejected by catalog or provenance validation"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 54,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "r Pharmace",
+          "start" : 125,
+          "end" : 135
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "unknown"
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "amoxicillin",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ls Ltd\nRe:",
+          "start" : 140,
+          "end" : 150
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 500,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " Suspected",
+          "start" : 150,
+          "end" : 160
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : " adve",
+          "start" : 160,
+          "end" : 165
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "rse drug r",
+          "start" : 165,
+          "end" : 175
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2026-03-02",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "eaction\n\nD",
+          "start" : 175,
+          "end" : 185
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "rash", "swelling" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "olleague,\n\nI am writ",
+          "start" : 190,
+          "end" : 210
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-03-04",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "olleague,\n",
+          "start" : 190,
+          "end" : 200
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ing to rep",
+          "start" : 210,
+          "end" : 220
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ing to rep",
+          "start" : 210,
+          "end" : 220
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "on in one ",
+          "start" : 250,
+          "end" : 260
+        } ]
+      },
+      "report_date" : {
+        "status" : "unknown"
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "GB",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "der Infirm",
+          "start" : 5,
+          "end" : 15
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "ected adve",
+          "start" : 230,
+          "end" : 240
+        } ]
+      }
+    }
+  } ]
 }
