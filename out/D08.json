@@ -1,0 +1,9 @@
+{
+  "document_id": "D08",
+  "catalog_version": "1.0",
+  "model": "replay/none",
+  "flags": [
+    "no_fixture"
+  ],
+  "cases": []
+}
