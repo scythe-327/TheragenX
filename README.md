@@ -1,12 +1,22 @@
 # Case Intake Exercise
 
-This implementation is offline-first and uses the local LM Studio OpenAI-compatible API when available.
+This implementation is offline-first, with a Java 21/Spring Boot 3 backend and a browser review UI. It uses the local LM Studio OpenAI-compatible API when available.
+
+## Java/Spring Boot
+
+Prerequisites: Java 21 and Maven 3.9+.
+
+```powershell
+mvn spring-boot:run
+```
+
+The Spring API serves `GET /api/catalog`, `GET /api/documents`, and `GET /api/documents/{id}` on port 8080. The UI is available at http://localhost:8080/.
 
 ## Run from fixtures
 
 ```powershell
 python app.py build
-python app.py serve
+mvn spring-boot:run
 ```
 
 Open http://127.0.0.1:8080.

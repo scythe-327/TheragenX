@@ -1,0 +1,27 @@
+package com.theragenx.caseintake;
+
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.stereotype.Service;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.*;
+import java.util.*;
+
+@Service
+public class CaseIntakeService {
+  private final ObjectMapper mapper = new ObjectMapper();
+  private final Path root = Path.of(".").toAbsolutePath().normalize();
+  private JsonNode catalog() throws IOException { return mapper.readTree(Files.readString(root.resolve("catalog/field_catalog.json"))); }
+  public JsonNode getCatalog() throws IOException { return catalog(); }
+  public List<Map<String,Object>> listDocuments() throws IOException {
+    List<Map<String,Object>> result=new ArrayList<>(); Path docs=root.resolve("documents");
+    try(var stream=Files.list(docs)) { for(Path p: stream.filter(x->x.getFileName().toString().endsWith(".txt")).sorted().toList()) { String id=p.getFileName().toString().replace(".txt",""); Map<String,Object> row=new LinkedHashMap<>(); row.put("id",id); row.put("title",Files.readString(p).lines().filter(x->!x.isBlank()).findFirst().orElse(id)); Path out=root.resolve("out/"+id+".json"); JsonNode o=Files.exists(out)?mapper.readTree(Files.readString(out)):mapper.createObjectNode().putArray("cases"); row.put("numberOfCases",o.path("cases").size()); row.put("flags",mapper.convertValue(o.path("flags"),new TypeReference<List<String>>(){})); result.add(row); } }
+    return result;
+  }
+  public Map<String,Object> getDocument(String id) throws IOException {
+    Path text=root.resolve("documents/"+id+".txt"); if(!Files.exists(text)) throw new NoSuchFileException(id);
+    Map<String,Object> result=new LinkedHashMap<>(); result.put("id",id); result.put("text",Files.readString(text, StandardCharsets.UTF_8)); Path out=root.resolve("out/"+id+".json"); result.put("extraction",Files.exists(out)?mapper.readTree(Files.readString(out)):null); return result;
+  }
+}
