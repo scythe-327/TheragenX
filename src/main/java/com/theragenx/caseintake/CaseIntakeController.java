@@ -15,4 +15,5 @@ public class CaseIntakeController {
   @GetMapping("/catalog") public JsonNode catalog() throws IOException { return service.getCatalog(); }
   @GetMapping("/documents") public List<Map<String,Object>> documents() throws IOException { return service.listDocuments(); }
   @GetMapping("/documents/{id}") public ResponseEntity<?> document(@PathVariable String id) throws IOException { try{return ResponseEntity.ok(service.getDocument(id));}catch(NoSuchFileException e){return ResponseEntity.notFound().build();} }
+  @PatchMapping("/documents/{id}/cases/{caseIndex}/fields/{fieldId}") public ResponseEntity<?> updateField(@PathVariable String id,@PathVariable int caseIndex,@PathVariable String fieldId,@RequestBody Map<String,Object> patch) throws IOException { try{return ResponseEntity.ok(service.updateField(id,caseIndex,fieldId,patch));}catch(NoSuchFileException e){return ResponseEntity.notFound().build();} }
 }

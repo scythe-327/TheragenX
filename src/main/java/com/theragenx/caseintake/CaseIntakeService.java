@@ -3,6 +3,7 @@ package com.theragenx.caseintake;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.springframework.stereotype.Service;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -23,5 +24,13 @@ public class CaseIntakeService {
   public Map<String,Object> getDocument(String id) throws IOException {
     Path text=root.resolve("documents/"+id+".txt"); if(!Files.exists(text)) throw new NoSuchFileException(id);
     Map<String,Object> result=new LinkedHashMap<>(); result.put("id",id); result.put("text",Files.readString(text, StandardCharsets.UTF_8)); Path out=root.resolve("out/"+id+".json"); result.put("extraction",Files.exists(out)?mapper.readTree(Files.readString(out)):null); return result;
+  }
+  public Map<String,Object> updateField(String documentId,int caseIndex,String fieldId,Map<String,Object> patch) throws IOException {
+    Path output=root.resolve("out/"+documentId+".json"); if(!Files.exists(output)) throw new NoSuchFileException(documentId);
+    ObjectNode document=(ObjectNode)mapper.readTree(Files.readString(output)); JsonNode cases=document.path("cases");
+    if(!cases.isArray()||caseIndex<0||caseIndex>=cases.size()) throw new NoSuchFileException("case "+caseIndex);
+    JsonNode fields=cases.get(caseIndex).path("fields"); if(!fields.isObject()||!fields.has(fieldId)) throw new NoSuchFileException(fieldId);
+    ObjectNode updated=(ObjectNode)fields.get(fieldId); if(patch.containsKey("status"))updated.put("status",String.valueOf(patch.get("status"))); if(patch.containsKey("value"))updated.set("value",mapper.valueToTree(patch.get("value"))); if(patch.containsKey("note"))updated.put("note",String.valueOf(patch.get("note")));
+    Files.writeString(output,mapper.writerWithDefaultPrettyPrinter().writeValueAsString(document)+"\n"); return Map.of("documentId",documentId,"caseIndex",caseIndex,"fieldId",fieldId,"field",updated);
   }
 }
